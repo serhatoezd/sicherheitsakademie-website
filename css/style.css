@@ -17,7 +17,7 @@
 /* ── Gradient-Hintergrund (z.B. Footer/Banner) ── */
 
 .gradient-background {
-  background: linear-gradient(300deg, #8a6a55, #5e4330);
+  background: linear-gradient(300deg, #caaa98, #9a8678);
   background-size: 180% 180%;
   animation: gradient-animation 18s ease infinite;
 }
